@@ -1,0 +1,84 @@
+# ============================================================
+# MaxUVEditor .gitignore
+# ============================================================
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# 构建产物与打包输出
+build/
+dist/
+output/
+*.zip
+*.7z
+*.tar.gz
+*.gup
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.o
+*.pch
+*.idb
+*.log
+
+# IDE 与编辑器配置
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+*.slnx
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+CMakeUserPresets.json
+
+# AI / Agent 本地工具配置与记忆
+.agent/
+.workbuddy/
+GEMINI.md
+
+# 内部交接文档、开发流水账与私人笔记（保留在本地，不推送到公开仓库）
+HANDOFF.md
+3ds_max_uv.md
+maya2020_uv_hotbox.md
+*.miora
+docs/P2-10_P2-11_改动说明.md
+
+# 临时测试输出与 QA 证据截图
+qa_evidence_*/
+docs/shots/
+*.tmp
+*.bak
+*.orig
+*.swp
+*~
+
+# 敏感本地配置与凭证
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+prefs.json
+secrets.*
+*.key
+*.pem
+*.pfx
+
+# 操作系统垃圾文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+ehthumbs.db
